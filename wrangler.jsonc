@@ -1,0 +1,13 @@
+{
+"name": "king-abdulaziz",
+"compatibility_date": "2026-12-19",
+"compatibility_flags": ["nodejs_compat"],
+"assets": {
+"directory": "./.next",
+"binding": "ASSETS"
+},
+"services": [
+{ "binding": "WORKER_SELF_REFERENCE", "service": "king-abdulaziz" }
+],
+"observability": { "enabled": true }
+}
